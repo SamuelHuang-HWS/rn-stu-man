@@ -1,11 +1,16 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+// 在应用的最顶层导入react-native-gesture-handler
+import "react-native-gesture-handler";
+import React from "react";
+
+import { StatusBar } from "expo-status-bar";
+import { StyleSheet, View } from "react-native";
+import AppNavigator from "./navigation/AppNavigator";
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <AppNavigator />
+      <StatusBar style='auto' />
     </View>
   );
 }
@@ -13,8 +18,6 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+    backgroundColor: "#fff",
   },
 });
